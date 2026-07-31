@@ -1,0 +1,10 @@
+<footer class="site-footer">
+  <div class="footer-container">
+    <p>&copy; {{ now.Format "2006" }} Thirunagari Sanjay Chakravarthi. Founder of Omnischema Venture.</p>
+    <div class="social-links">
+      {{ with .Site.Params.github }}<a href="{{ . }}" target="_blank" rel="noopener">GitHub</a>{{ end }}
+      {{ with .Site.Params.linkedin }}<a href="{{ . }}" target="_blank" rel="noopener">LinkedIn</a>{{ end }}
+      {{ with .Site.Params.email }}<a href="mailto:{{ . }}">Contact</a>{{ end }}
+    </div>
+  </div>
+</footer>

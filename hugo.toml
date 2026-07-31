@@ -1,0 +1,47 @@
+baseURL = 'https://github.io'
+languageCode = 'en-us'
+title = 'Thirunagari Sanjay Chakravarthi — Portfolio'
+theme = 'omnischema-apple'
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
+[params]
+  author = 'Thirunagari Sanjay Chakravarthi'
+  description = 'Agribusiness Supply Chain Specialist & Founder of Omnischema Venture'
+  email = 'sanjay.chakravarthi@omnischema.io'
+  location = 'Hyderabad / Bengaluru, India'
+  linkedin = 'https://linkedin.com/in/sanjay-chakravarthi-ag'
+  github = 'https://github.com/sanjay-chakravarthi/portfolio'
+  omnischemaVentureUrl = 'https://omnischema.io'
+
+[[menu.main]]
+  name = 'Home'
+  url = '/'
+  weight = 10
+
+[[menu.main]]
+  name = 'About & Resume'
+  url = '/about/'
+  weight = 20
+
+[[menu.main]]
+  name = 'Projects'
+  url = '/projects/'
+  weight = 30
+
+[[menu.main]]
+  name = 'Omnischema (Venture)'
+  url = '/omnischema/'
+  weight = 40
+
+[[menu.main]]
+  name = 'Patterns'
+  url = '/posts/patterns/'
+  weight = 50
+
+[[menu.main]]
+  name = 'Case Studies'
+  url = '/posts/case-studies/'
+  weight = 60

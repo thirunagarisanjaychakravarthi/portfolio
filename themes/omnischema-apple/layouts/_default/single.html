@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="single-post">
+  <header>
+    <h1>{{ .Title }}</h1>
+    <p class="post-meta">By {{ .Params.author | default .Site.Params.author }} • {{ .Date.Format "Jan 2, 2006" }}</p>
+  </header>
+  <div class="post-content">
+    {{ .Content }}
+  </div>
+</article>
+{{ end }}

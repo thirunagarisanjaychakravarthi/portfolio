@@ -1,0 +1,12 @@
+name = "omnischema-apple"
+license = "MIT"
+licenselink = "https://github.com/sanjay-chakravarthi/portfolio/blob/main/LICENSE"
+description = "Apple-inspired minimalist Hugo theme for Agribusiness & Agri-Tech Portfolio"
+homepage = "https://github.com/sanjay-chakravarthi/portfolio"
+tags = ["portfolio", "agribusiness", "apple-style", "minimal", "resume"]
+features = ["responsive", "apple-design", "clean-typography", "case-studies"]
+min_version = "0.110.0"
+
+[author]
+  name = "Thirunagari Sanjay Chakravarthi"
+  homepage = "https://github.com/sanjay-chakravarthi"

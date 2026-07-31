@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="list-section">
+  <header class="section-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="section-desc">{{ . }}</p>{{ end }}
+  </header>
+  <div class="posts-grid">
+    {{ range .Pages }}
+      <article class="post-card">
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <p class="summary">{{ .Summary }}</p>
+        <span class="read-more">Read More &rarr;</span>
+      </article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
